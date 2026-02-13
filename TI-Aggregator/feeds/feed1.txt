@@ -1,0 +1,11 @@
+185.234.219.14
+91.203.4.17
+bad-domain.com
+evil-site.ru
+http://evil.com/login.php
+http://phishingsite.net/verify
+44d88612fea8a8f36de82e1278abb02f
+e99a18c428cb38d5f260853678922e03
+phish@evilmail.com
+support@fakebank.com
+185.234.219.14
